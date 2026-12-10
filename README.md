@@ -1,4 +1,4 @@
-# Book a call — youxfz.site
+# Book a call at youxfz.site
 
 An interactive, single-page booking experience for **Youssouf Zerzaihi**, electrical engineer and full-stack developer. A WebGL cloudscape and G650 fly behind a three-step request form that hands off to email or WhatsApp.
 
@@ -32,9 +32,9 @@ npm run preview   # serves the production build
 
 The form validates three steps:
 
-1. **Who** — name, email, optional phone, company, and website/LinkedIn.
-2. **Project** — project types, brief, budget, and timeline.
-3. **Time** — the next 10 business days, with slots at 10:00, 11:30, 13:00, 14:30, and 16:00 in `Africa/Algiers`.
+1. **Who:** name, email, optional phone, company, and website/LinkedIn.
+2. **Project:** project types, brief, budget, and timeline.
+3. **Time:** the next 10 business days, with slots at 10:00, 11:30, 13:00, 14:30, and 16:00 in `Africa/Algiers`.
 
 Slots are converted to the visitor's timezone. When a slot falls on the next or previous local day, the label shows `+1d` or `−1d`.
 
@@ -44,7 +44,7 @@ On submit, the page does **not** post anywhere. It builds a request summary and 
 - a prefilled WhatsApp message to `+213 558 07 06 09`
 - a "copy request" fallback
 
-The success panel and "back to edit" are entirely client-side. Nothing is stored or sent automatically — the visitor still has to press send in their email app or WhatsApp.
+The success panel and "back to edit" are entirely client-side. Nothing is stored or sent automatically; the visitor still has to press send in their email app or WhatsApp.
 
 ## Deploying
 
@@ -52,8 +52,8 @@ The site is deployed on Vercel at `https://book.youxfz.site/`. The Vercel projec
 
 `vite.config.js` sets `base: "./"`, so the same `dist/` build also works from a subpath. If you serve it manually:
 
-- `https://book.youxfz.site/` — upload the contents of `dist/` to the subdomain root.
-- `https://youxfz.site/book/` — upload the contents of `dist/` into a `book/` directory.
+- `https://book.youxfz.site/`: upload the contents of `dist/` to the subdomain root.
+- `https://youxfz.site/book/`: upload the contents of `dist/` into a `book/` directory.
 
 Serve the directory with a trailing slash. No SPA rewrite rules are required; the page has no client-side routing.
 

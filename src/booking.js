@@ -596,7 +596,7 @@ export function initBooking() {
     }
 
     state.requestText = buildMessage();
-    state.requestSubject = `Discovery call request — ${data.name}`;
+    state.requestSubject = `Discovery call request: ${data.name}`;
     const encodedSubject = encodeURIComponent(state.requestSubject);
     const encodedBody = encodeURIComponent(state.requestText);
     if (emailLink) emailLink.href = `mailto:youssoufzerzaihi@gmail.com?subject=${encodedSubject}&body=${encodedBody}`;
@@ -723,14 +723,14 @@ export function initBooking() {
   copyButton?.addEventListener("click", async () => {
     try {
       await copyText(state.requestText);
-      showToast("Request copied — paste it wherever you like.");
+      showToast("Request copied. Paste it wherever you like.");
     } catch {
       showToast("Couldn't copy automatically. Select the request text and copy it.");
     }
   });
 
   emailLink?.addEventListener("click", () => {
-    showToast("Opening your email app — press send and I'll confirm by reply.");
+    showToast("Opening your email app. Press send and I'll confirm by reply.");
   });
 
   updateDialLabel();
