@@ -90,4 +90,3 @@ The aircraft model lives at `public/assets/g650.glb`; replace it with another `.
 
 - Aircraft: [Gulfstream G650ER by Luca Martina](https://sketchfab.com/3d-models/gulfstream-g650er-b88fa0194c2b49ef8560337ab96d7579), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), simplified and relit for the web.
 - Fonts: Geist and Geist Mono (SIL Open Font License), Instrument Serif (SIL Open Font License).
-- Design direction inspired by [genz.webdeveloper.com](https://book.genzwebdeveloper.com/); all copy, branding, and imagery are original to Youssouf Zerzaihi.
