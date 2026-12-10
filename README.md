@@ -2,7 +2,8 @@
 
 An interactive, single-page booking experience for **Youssouf Zerzaihi**, electrical engineer and full-stack developer. A WebGL cloudscape and G650 fly behind a three-step request form that hands off to email or WhatsApp.
 
-**Live site:** `https://book.youxfz.site/`
+**Live site:** [book.youxfz.site](https://book.youxfz.site/)  
+**Source:** [github.com/youssoufzerzaihi-glitch/youxfz-book](https://github.com/youssoufzerzaihi-glitch/youxfz-book)
 
 ## Stack
 
@@ -47,7 +48,7 @@ The success panel and "back to edit" are entirely client-side. Nothing is stored
 
 ## Deploying
 
-The site is deployed on Vercel at `https://book.youxfz.site/`, with the source on GitHub. Vercel builds it with `npm run build` and serves `dist/`.
+The site is deployed on Vercel at `https://book.youxfz.site/`. The Vercel project is connected to the GitHub repository, so every push to `main` triggers a production deployment. Vercel builds with `npm run build` and serves `dist/`.
 
 `vite.config.js` sets `base: "./"`, so the same `dist/` build also works from a subpath. If you serve it manually:
 
