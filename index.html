@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ece4ec" />
+  <title>Book a call · Youssouf Zerzaihi</title>
+  <meta name="description" content="Take off through the clouds and book a discovery call with Youssouf Zerzaihi — electrical engineer and full-stack developer." />
+  <link rel="canonical" href="https://book.youxfz.site/" />
+  <meta property="og:url" content="https://book.youxfz.site/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Book a call · Youssouf Zerzaihi" />
+  <meta property="og:description" content="Big ideas start above the noise. Let's talk about your next system, product or website." />
+  <meta property="og:image" content="https://book.youxfz.site/assets/youssouf-hero.webp" />
+  <meta property="og:image:alt" content="Youssouf Zerzaihi working at his laptop." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Book a call · Youssouf Zerzaihi" />
+  <meta name="twitter:description" content="Big ideas start above the noise. Let's talk about your next system, product or website." />
+  <meta name="twitter:image" content="https://book.youxfz.site/assets/youssouf-hero.webp" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/youssouf-portrait.webp" />
+  <link rel="preload" href="assets/g650.glb" as="fetch" type="model/gltf-binary" crossorigin />
+  <link rel="preload" href="assets/youssouf-portrait.webp" as="image" type="image/webp" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#board">Skip to booking</a>
+
+  <div class="sky" data-sky-stage="0" aria-hidden="true">
+    <div class="sky-layer sky-dawn"></div>
+    <div class="sky-layer sky-climb"></div>
+    <div class="sky-layer sky-clear"></div>
+    <div class="sky-layer sky-sunset"></div>
+    <div class="sun"></div>
+    <div class="sun-rays"></div>
+  </div>
+
+  <div class="scene-fallback" aria-hidden="true">
+    <i class="fallback-cloud c1"></i>
+    <i class="fallback-cloud c2"></i>
+    <i class="fallback-cloud c3"></i>
+    <i class="fallback-cloud c4"></i>
+    <i class="fallback-cloud c5"></i>
+  </div>
+  <canvas class="flight" id="flight" aria-hidden="true"></canvas>
+
+  <div class="veil" aria-hidden="true">
+    <span class="veil-mark">youxfz<span>.</span>site</span>
+    <span class="veil-note">Entering the clouds</span>
+    <i class="veil-line"></i>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hud-top" id="hud">
+    <a class="mark" href="https://youxfz.site" aria-label="Youssouf Zerzaihi — youxfz.site">
+      youxfz<span>.</span>site
+    </a>
+    <a class="cta" href="#board">
+      Book a call
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21.5 3.5 2.8 10.6l7 2.6 2.6 7z"></path>
+        <path d="m9.8 13.2 11.7-9.7"></path>
+      </svg>
+    </a>
+  </header>
+
+  <nav class="rail" aria-label="Chapters">
+    <div class="rail-alt" aria-hidden="true">
+      <span class="kicker">Altitude · ft</span>
+      <b data-altitude>3,200</b>
+    </div>
+    <ol style="--m: 0">
+      <li data-chapter="takeoff" class="on">
+        <button type="button" data-scroll-to="#takeoff">
+          <span class="rail-label">Take off · the idea</span>
+          <span class="rail-n">01</span>
+          <span class="rail-dot"></span>
+        </button>
+      </li>
+      <li data-chapter="plan">
+        <button type="button" data-scroll-to="#plan">
+          <span class="rail-label">A time · we talk</span>
+          <span class="rail-n">02</span>
+          <span class="rail-dot"></span>
+        </button>
+      </li>
+      <li data-chapter="board">
+        <button type="button" data-scroll-to="#board">
+          <span class="rail-label">Book</span>
+          <span class="rail-n">03</span>
+          <span class="rail-dot"></span>
+        </button>
+      </li>
+    </ol>
+  </nav>
+
+  <div class="hud-status kicker" aria-hidden="true">
+    <span class="dot"></span>
+    <span data-status>In the clouds</span>
+  </div>
+
+  <a class="wa-fab" href="https://wa.me/213558070609?text=Hi%20Youssouf%2C%20I%20found%20your%20site%20and%20I%27d%20like%20to%20book%20a%20discovery%20call." target="_blank" rel="noreferrer" aria-label="Chat with Youssouf on WhatsApp">
+    <span class="wa-tip" aria-hidden="true">Chat on WhatsApp</span>
+    <i class="wa-ring" aria-hidden="true"></i>
+    <i class="wa-ring r2" aria-hidden="true"></i>
+    <span class="wa-body">
+      <svg width="29" height="29" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+      </svg>
+    </span>
+  </a>
+
+  <main>
+    <section id="takeoff" class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow kicker hero-eyebrow">Youssouf Zerzaihi · Electrical Engineer<span class="eyebrow-extra"> &amp; Full-Stack Developer</span></p>
+        <h1 class="hero-title">
+          <span class="line">Big ideas start</span>
+          <em class="line">above the noise.</em>
+        </h1>
+        <p class="lede hero-lede">I build the systems behind ambitious ideas — from industrial control and automation to fast, modern web products. Scroll to take off; your call is waiting above the clouds.</p>
+        <div class="hero-step">
+          <span class="step-n">01</span>
+          <p><b>Bring the problem.</b> A control system, an automation platform, a website, a full-stack product. Rough is fine.</p>
+        </div>
+      </div>
+      <div class="cue kicker" aria-hidden="true">
+        <span>Scroll to take off</span>
+        <i></i>
+      </div>
+    </section>
+
+    <section id="plan" class="step step-pair">
+      <div class="step-in" data-reveal>
+        <span class="step-n">02</span>
+        <h2 class="display" data-split>
+          <span class="title-line">Pick a time.</span>
+        </h2>
+        <p>Thirty minutes on a video call, shown in your own time zone. No pitch, no pressure.</p>
+      </div>
+      <div class="step-in step-right" data-reveal>
+        <span class="step-n">03</span>
+        <h2 class="display" data-split>
+          <span class="title-line">Then we build it.</span>
+        </h2>
+        <p>Control logic and industrial systems up front. React, Next.js and Node.js behind. One clear plan across both.</p>
+      </div>
+    </section>
+
+    <section class="clear">
+      <div class="clear-in" data-reveal>
+        <h2 class="display display-xl" data-split aria-label="Clear skies ahead.">
+          <span class="title-line">Clear skies</span>
+          <em class="title-line">ahead.</em>
+        </h2>
+      </div>
+    </section>
+
+    <section id="board" class="board">
+      <div class="board-head" data-reveal>
+        <p class="eyebrow kicker">Discovery call · 30 min · Google Meet</p>
+        <h2 class="display board-title">
+          Let's talk about<br />
+          <em>your next build.</em>
+        </h2>
+        <p class="lede">Tell me a little about you and what you're building, then pick a time that suits you.</p>
+      </div>
+
+      <div class="book" id="book">
+        <form class="book-card" id="booking-form" novalidate aria-label="Book a discovery call">
+          <div class="book-main">
+            <div class="host host-compact">
+              <img src="assets/youssouf-portrait.webp" alt="" width="44" height="44" />
+              <div>
+                <b>Discovery call with Youssouf Zerzaihi</b>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+                  30 min
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"></rect><path d="m16 10.5 5-3v9l-5-3"></path></svg>
+                  Google Meet
+                </span>
+              </div>
+            </div>
+
+            <ol class="steps" aria-label="Booking steps">
+              <li class="on">
+                <button type="button" data-step-target="1" aria-label="Step 1: Your details" aria-current="step">
+                  <span class="steps-n">1</span><span class="steps-t">Your details</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-step-target="2" aria-label="Step 2: Your project">
+                  <span class="steps-n">2</span><span class="steps-t">Your project</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-step-target="3" aria-label="Step 3: Pick a time">
+                  <span class="steps-n">3</span><span class="steps-t">Pick a time</span>
+                </button>
+              </li>
+            </ol>
+            <div class="progress" aria-hidden="true"><i></i></div>
+
+            <div class="form-panels">
+              <section class="form-panel" data-panel="1" aria-labelledby="step-1-title">
+                <div class="step-head">
+                  <span class="kicker">Step 1 of 3</span>
+                  <h3 id="step-1-title">Your details</h3>
+                  <p>So I know who I'm talking to.</p>
+                </div>
+                <div class="step-body">
+                  <div class="f-grid">
+                    <div class="f" data-field="name">
+                      <label class="f-label" for="f-name">Full name</label>
+                      <input id="f-name" name="name" placeholder="Jane Cooper" autocomplete="name" maxlength="120" required />
+                      <p class="f-err" hidden>Please tell me your name.</p>
+                    </div>
+                    <div class="f" data-field="email">
+                      <label class="f-label" for="f-email">Email</label>
+                      <input id="f-email" name="email" type="email" placeholder="jane@company.com" autocomplete="email" inputmode="email" maxlength="200" required />
+                      <p class="f-err" hidden>Please enter a valid email address.</p>
+                    </div>
+                    <div class="f wide" data-field="phone">
+                      <label class="f-label" for="f-phone">Phone / WhatsApp <span class="f-opt">Optional</span></label>
+                      <div class="phone">
+                        <div class="dial">
+                          <span aria-hidden="true" data-dial-label>DZ +213</span>
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"></path></svg>
+                          <select aria-label="Country code" autocomplete="tel-country-code" data-dial-select>
+                            <option value="+213" selected>Algeria (+213)</option>
+                            <option value="+33">France (+33)</option>
+                            <option value="+44">United Kingdom (+44)</option>
+                            <option value="+1">United States (+1)</option>
+                            <option value="+1-ca">Canada (+1)</option>
+                            <option value="+971">United Arab Emirates (+971)</option>
+                            <option value="+966">Saudi Arabia (+966)</option>
+                            <option value="+974">Qatar (+974)</option>
+                            <option value="+49">Germany (+49)</option>
+                            <option value="+34">Spain (+34)</option>
+                            <option value="+39">Italy (+39)</option>
+                            <option value="+32">Belgium (+32)</option>
+                            <option value="+41">Switzerland (+41)</option>
+                            <option value="+31">Netherlands (+31)</option>
+                            <option value="+46">Sweden (+46)</option>
+                            <option value="+90">Türkiye (+90)</option>
+                            <option value="+212">Morocco (+212)</option>
+                            <option value="+216">Tunisia (+216)</option>
+                            <option value="+20">Egypt (+20)</option>
+                            <option value="+91">India (+91)</option>
+                            <option value="+61">Australia (+61)</option>
+                            <option value="+65">Singapore (+65)</option>
+                            <option value="+27">South Africa (+27)</option>
+                          </select>
+                        </div>
+                        <input id="f-phone" name="phone" type="tel" placeholder="555 00 00 00" autocomplete="tel-national" inputmode="tel" maxlength="24" />
+                      </div>
+                      <p class="f-err" hidden>That phone number looks a little short.</p>
+                    </div>
+                    <div class="f">
+                      <label class="f-label" for="f-company">Company / brand <span class="f-opt">Optional</span></label>
+                      <input id="f-company" name="company" placeholder="Acme Studio" autocomplete="organization" maxlength="120" />
+                    </div>
+                    <div class="f">
+                      <label class="f-label" for="f-website">Website / LinkedIn <span class="f-opt">Optional</span></label>
+                      <input id="f-website" name="website" placeholder="acme.com or /in/you" autocomplete="url" inputmode="url" maxlength="200" />
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="form-panel" data-panel="2" aria-labelledby="step-2-title" hidden>
+                <div class="step-head">
+                  <span class="kicker">Step 2 of 3</span>
+                  <h3 id="step-2-title">Your project</h3>
+                  <p>A little context goes a long way.</p>
+                </div>
+                <div class="step-body">
+                  <div class="f" data-field="types">
+                    <fieldset class="fieldset">
+                      <legend class="f-label">What are we building?</legend>
+                      <div class="chips" data-types>
+                        <label class="chip">
+                          <input type="checkbox" name="projectType" value="Website" />
+                          <span class="chip-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+                          Website
+                        </label>
+                        <label class="chip">
+                          <input type="checkbox" name="projectType" value="Web app" />
+                          <span class="chip-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+                          Web app
+                        </label>
+                        <label class="chip">
+                          <input type="checkbox" name="projectType" value="Automation" />
+                          <span class="chip-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+                          Automation
+                        </label>
+                        <label class="chip">
+                          <input type="checkbox" name="projectType" value="Control system" />
+                          <span class="chip-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+                          Control system
+                        </label>
+                        <label class="chip">
+                          <input type="checkbox" name="projectType" value="Electrical design" />
+                          <span class="chip-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+                          Electrical design
+                        </label>
+                        <label class="chip">
+                          <input type="checkbox" name="projectType" value="Something else" />
+                          <span class="chip-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+                          Something else
+                        </label>
+                      </div>
+                      <p class="f-err" hidden>Pick at least one kind of project.</p>
+                    </fieldset>
+                  </div>
+
+                  <div class="f" data-field="brief">
+                    <label class="f-label" for="f-brief">Tell me about it</label>
+                    <textarea id="f-brief" name="brief" placeholder="The problem, the rough idea, the deadline — anything that helps me understand it." maxlength="1200" required></textarea>
+                    <div class="f-meta">
+                      <p class="f-err" hidden>A sentence or two is plenty.</p>
+                      <span class="f-count" data-count>0 / 1200</span>
+                    </div>
+                  </div>
+
+                  <div class="split-fields">
+                    <div class="f">
+                      <fieldset class="fieldset">
+                        <legend class="f-label">Rough budget <span class="f-opt">Optional</span></legend>
+                        <div class="seg">
+                          <label><input type="radio" name="budget" value="Under $1k" /><span>Under $1k</span></label>
+                          <label><input type="radio" name="budget" value="$1k – $3k" /><span>$1k – $3k</span></label>
+                          <label><input type="radio" name="budget" value="$3k – $8k" /><span>$3k – $8k</span></label>
+                          <label><input type="radio" name="budget" value="$8k+" /><span>$8k+</span></label>
+                          <label><input type="radio" name="budget" value="Not sure yet" /><span>Not sure yet</span></label>
+                        </div>
+                      </fieldset>
+                    </div>
+
+                    <div class="f">
+                      <fieldset class="fieldset">
+                        <legend class="f-label">Timeline <span class="f-opt">Optional</span></legend>
+                        <div class="seg">
+                          <label><input type="radio" name="timeline" value="ASAP" /><span>ASAP</span></label>
+                          <label><input type="radio" name="timeline" value="2–4 weeks" /><span>2–4 weeks</span></label>
+                          <label><input type="radio" name="timeline" value="1–3 months" /><span>1–3 months</span></label>
+                          <label><input type="radio" name="timeline" value="Flexible" /><span>Flexible</span></label>
+                        </div>
+                      </fieldset>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="form-panel" data-panel="3" aria-labelledby="step-3-title" hidden>
+                <div class="step-head">
+                  <span class="kicker">Step 3 of 3</span>
+                  <h3 id="step-3-title">Pick a time</h3>
+                  <p>Choose a day and a slot that works for you.</p>
+                </div>
+                <div class="step-body when">
+                  <div class="f" data-field="day">
+                    <span class="f-label" id="day-label">Choose a day</span>
+                    <div class="days" data-days role="radiogroup" aria-labelledby="day-label"></div>
+                  </div>
+                  <div class="f" data-field="time">
+                    <span class="f-label" id="time-label">Choose a time</span>
+                    <div class="times" data-times role="radiogroup" aria-labelledby="time-label"></div>
+                    <p class="zone">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z"></path></svg>
+                      <span>Times shown in your timezone (<b data-tz-label>local</b>) · availability in Algiers.</span>
+                    </p>
+                    <p class="f-err" hidden>Pick a time that suits you.</p>
+                  </div>
+                  <div class="picked" data-picked hidden aria-live="polite"></div>
+                  <a class="wa-inline" data-wa-alt href="https://wa.me/213558070609?text=Hi%20Youssouf%2C%20I%27d%20like%20to%20book%20a%20discovery%20call." target="_blank" rel="noreferrer">Prefer WhatsApp? Skip the form and message me ↗</a>
+                </div>
+              </section>
+            </div>
+
+            <div class="book-foot">
+              <button class="back" type="button" data-back hidden>← Back</button>
+              <span class="foot-note" data-footnote>Takes about a minute.</span>
+              <button class="btn primary" type="button" data-next>
+                <span>Continue</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>
+              </button>
+            </div>
+          </div>
+
+          <aside class="book-side" aria-label="Call summary">
+            <div class="host">
+              <img src="assets/youssouf-portrait.webp" alt="Youssouf Zerzaihi" width="64" height="64" />
+              <div>
+                <span class="kicker">Your host</span>
+                <b>Youssouf Zerzaihi</b>
+                <span>Engineer &amp; developer</span>
+              </div>
+            </div>
+            <ul class="facts">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+                Discovery call · 30 min
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"></rect><path d="m16 10.5 5-3v9l-5-3"></path></svg>
+                Google Meet · link by email
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z"></path></svg>
+                Shown in your timezone
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                Free, no commitment
+              </li>
+            </ul>
+            <div class="sum">
+              <span class="kicker">Your brief</span>
+              <p class="sum-empty">Fills in as you go.</p>
+              <dl data-summary hidden>
+                <div data-sum-row="name"><dt>Name</dt><dd data-sum-name></dd></div>
+                <div data-sum-row="project"><dt>Project</dt><dd data-sum-project></dd></div>
+                <div data-sum-row="time"><dt>When</dt><dd data-sum-time></dd></div>
+              </dl>
+            </div>
+            <a class="wa" href="https://wa.me/213558070609?text=Hi%20Youssouf%2C%20I%20found%20your%20site%20and%20I%27d%20like%20to%20book%20a%20discovery%20call." target="_blank" rel="noreferrer">Prefer WhatsApp? Message me ↗</a>
+          </aside>
+        </form>
+
+        <div class="landed" data-landed tabindex="-1" aria-live="polite">
+          <div class="landed-icon" aria-hidden="true">
+            <svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+          </div>
+          <span class="kicker">Request ready</span>
+          <h3>One last step<br /><em>before takeoff.</em></h3>
+          <p>Your request is ready. Send it by email or WhatsApp — nothing goes out until you hit send.</p>
+          <div class="landed-summary" data-landed-summary></div>
+          <div class="landed-actions">
+            <a class="btn primary" data-email-link href="#">Send by email</a>
+            <a class="btn ghost" data-wa-link href="#" target="_blank" rel="noreferrer">Send on WhatsApp</a>
+          </div>
+          <button class="typo" type="button" data-copy>Copy request instead</button>
+          <button class="landed-back" type="button" data-back-edit>← Back to edit</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="foot-brand">
+        <a class="mark" href="https://youxfz.site">youxfz<span>.</span>site</a>
+        <p>Complex systems, clear thinking.<br />Engineer &amp; developer, Algeria.</p>
+      </div>
+      <div>
+        <span class="kicker">Write</span>
+        <a href="mailto:youssoufzerzaihi@gmail.com">youssoufzerzaihi@gmail.com</a>
+      </div>
+      <div>
+        <span class="kicker">WhatsApp</span>
+        <a href="https://wa.me/213558070609" target="_blank" rel="noreferrer">+213 558 07 06 09</a>
+      </div>
+      <div>
+        <span class="kicker">Elsewhere</span>
+        <a href="https://www.linkedin.com/in/youssouf-zerzaihi" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://youxfz.site" target="_blank" rel="noreferrer">Portfolio</a>
+      </div>
+      <p class="kicker legal">
+        © 2026 Youssouf Zerzaihi · Aircraft (CC BY 4.0, simplified and relit):
+        <a href="https://sketchfab.com/3d-models/gulfstream-g650er-b88fa0194c2b49ef8560337ab96d7579" target="_blank" rel="noreferrer">Gulfstream G650ER by Luca Martina</a>
+        · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">licence</a> · Design inspired by <a href="https://book.genzwebdeveloper.com/" target="_blank" rel="noreferrer">genz.webdeveloper</a>
+      </p>
+    </footer>
+  </main>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript-note">This booking page works best with JavaScript. Email <a href="mailto:youssoufzerzaihi@gmail.com">youssoufzerzaihi@gmail.com</a> to book a call.</div>
+  </noscript>
+</body>
+</html>
