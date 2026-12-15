@@ -1,8 +1,9 @@
-# Book a call at youxfz.site
+# Book a call at book.youxfz.com
 
 An interactive, single-page booking experience for **Youssouf Zerzaihi**, electrical engineer and full-stack developer. A WebGL cloudscape and G650 fly behind a three-step request form that hands off to email or WhatsApp.
 
-**Live site:** [book.youxfz.site](https://book.youxfz.site/)  
+**Live site:** [book.youxfz.com](https://book.youxfz.com/)  
+**Mirror domain:** [book.youxfz.site](https://book.youxfz.site/) redirects to the `.com` address above  
 **Source:** [github.com/youssoufzerzaihi-glitch/youxfz-book](https://github.com/youssoufzerzaihi-glitch/youxfz-book)
 
 ## Stack
@@ -48,11 +49,11 @@ The success panel and "back to edit" are entirely client-side. Nothing is stored
 
 ## Deploying
 
-The site is deployed on Vercel at `https://book.youxfz.site/`. The Vercel project is connected to the GitHub repository, so every push to `main` triggers a production deployment. Vercel builds with `npm run build` and serves `dist/`.
+The site is deployed on Vercel at `https://book.youxfz.com/`. The Vercel project is connected to the GitHub repository, so every push to `main` triggers a production deployment. Vercel builds with `npm run build` and serves `dist/`. The `book.youxfz.site` domain redirects permanently to `book.youxfz.com`, so both addresses reach the same build and only one canonical URL exists.
 
 `vite.config.js` sets `base: "./"`, so the same `dist/` build also works from a subpath. If you serve it manually:
 
-- `https://book.youxfz.site/`: upload the contents of `dist/` to the subdomain root.
+- `https://book.youxfz.com/`: upload the contents of `dist/` to the subdomain root.
 - `https://youxfz.site/book/`: upload the contents of `dist/` into a `book/` directory.
 
 Serve the directory with a trailing slash. No SPA rewrite rules are required; the page has no client-side routing.
@@ -65,7 +66,7 @@ The host should return these MIME types:
 | `.webp` | `image/webp` |
 | `.woff2` | `font/woff2` |
 
-Canonical, Open Graph, and Twitter URLs are hard-coded to `https://book.youxfz.site/`. If you move the site, update those tags in `index.html` and the absolute `og:image` / `twitter:image` URLs.
+Canonical, Open Graph, and Twitter URLs are hard-coded to `https://book.youxfz.com/`. If you move the site, update those tags in `index.html` and the absolute `og:image` / `twitter:image` URLs together.
 
 ## Customising
 
